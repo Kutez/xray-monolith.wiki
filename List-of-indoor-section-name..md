@@ -1,5 +1,6 @@
 **Generally, you will only need to add "_indoor" at the end of section name for indoor support. This will only work with listed sounds below.**
 
+Shot sounds is mainly coded from the engine side, have full support like transistioning from in to outdoor and vice versa (expect NPC). Sounds from Other sounds section don't.
 # Shot sounds: 
 - [normal gun sound] - [silencer variation]
 - snd_shoot_indoor - snd_silncer_shot_indoor
