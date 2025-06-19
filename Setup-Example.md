@@ -1,4 +1,5 @@
 Recommend adding indoor sounds through DLTX.
+Here is an example of a crash-free setup.
 ```
 ![wpn_ak]
 snd_shot_misfire_actor_indoor = wpn_ak_snd_silencer_indoor
