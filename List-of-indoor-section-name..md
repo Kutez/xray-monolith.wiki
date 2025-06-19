@@ -2,7 +2,7 @@
 
 Shot sounds is mainly coded from the engine side, have full support like transitioning from in to outdoor and vice versa (expect NPC). Sounds from Other sounds section don't, either full indoor or full outdoor when the indoor score surpasses a certain score (0.75)
 # Shot sounds: 
-- [normal gun sound] - [silencer variation]
+[normal gun sound] - [silencer variation]
 - snd_shoot_indoor - snd_silncer_shot_indoor
 - snd_shoot_actor_indoor - snd_silncer_shot_actor_indoor
 - snd_shoot_actor_first_indoor - snd_silncer_shoot_actor_first_indoor
