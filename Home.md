@@ -1,5 +1,5 @@
 Guide for Indoor Gunsound Framework.
 
 Content:
-- https://github.com/Kutez/xray-monolith/wiki/List-of-indoor-section-name.
-
+- [All supported section.](https://github.com/Kutez/xray-monolith/wiki/Setup-Example)
+- [Setup Example](https://github.com/Kutez/xray-monolith/wiki/Setup-Example)
