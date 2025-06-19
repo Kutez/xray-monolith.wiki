@@ -1,1 +1,1 @@
-Welcome to the xray-monolith wiki!
+Guide for Indoor Gunsound Framework.
