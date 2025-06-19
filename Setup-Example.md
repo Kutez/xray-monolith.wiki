@@ -18,4 +18,4 @@ snd_1_layer = weapons\indoor\akm\close_1
 snd_1_layer = weapons\indoor_test
 ```
 
-Save this file as "mod_system_[your custom name].ltx"
+Save this file as "mod_system_[your custom name].ltx". The priority for DLTX is from a to z. So z will have the highest priority.
