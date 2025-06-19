@@ -1,6 +1,7 @@
-## Generally, you will only need to add "_indoor" at the end of section name for indoor support. This will only work with listed sounds below.
+**Generally, you will only need to add "_indoor" at the end of section name for indoor support. This will only work with listed sounds below.**
 
-# Shot sounds: [normal gun sound] - [silencer variation]
+# Shot sounds: 
+- [normal gun sound] - [silencer variation]
 - snd_shoot_indoor - snd_silncer_shot_indoor
 - snd_shoot_actor_indoor - snd_silncer_shot_actor_indoor
 - snd_shoot_actor_first_indoor - snd_silncer_shoot_actor_first_indoor
