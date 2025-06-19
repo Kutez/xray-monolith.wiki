@@ -11,6 +11,7 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 - snd_tail_indoor - snd_silncer_tail_indoor: For extra tail sounds when in large indoor area.
 
 # Others:
+**Gun**
 -	sndHide = "snd_holster_indoor",
 -	sndHideActor = "snd_holster_actor_indoor",
 -	sndClickMisfire = "snd_misfire_indoor", 
@@ -26,21 +27,21 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 -	sndReloadMisfireActor = "snd_reload_misfire_actor_indoor",
 -	sndSwitch = "snd_switch_indoor", -- switch from UBGL to normal and vice versa
 -	sndSwitchMode = "snd_switch_mode_indoor", -- switch fire-mode
-	--- Shotgun
+**Shotgun**
 -	sndReload1 = "snd_reload_1_indoor", -- reloading one round for DB shotguns
 -	sndAddCartridge = "snd_add_cartridge_indoor", -- Shotgun
 -	sndOpen = "snd_open_weapon_indoor", -- Shotgun
 -	sndClose = "snd_close_weapon_indoor", -- Shotgun
 -	sndCloseEmpty = "snd_close_weapon_empty_indoor", -- Shotgun
 -	sndBore = "snd_bore_indoor", -- Shotgun
-	--- Explosive
+**Explosive**
 -	sndExplode = "snd_explode_indoor",
-	--- PDA
+**PDA**
 -	sndButtonPress = "snd_btn_press_indoor", -- PDA
 -	sndButtonRelease = "snd_btn_release_indoor", -- PDA
 -	sndEmptyBattery = "snd_empty_indoor",  -- PDA
 -	sndHideEmpty = "snd_holster_empty_indoor", -- PDA
-
+**Misc item**
 -	sndTurnOff = "snd_turn_off_indoor", -- for torch
 -	sndTurnOn = "snd_turn_on_indoor",
 -	sndZoomIn = "snd_zoomin_indoor", --binocular
