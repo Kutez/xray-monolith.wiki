@@ -12,6 +12,8 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 
 # Others:
 **Gun**
+-	sndShow = "snd_draw_indoor",
+-	sndShowActor = "snd_draw_actor_indoor",
 -	sndHide = "snd_holster_indoor",
 -	sndHideActor = "snd_holster_actor_indoor",
 -	sndClickMisfire = "snd_misfire_indoor", 
@@ -42,11 +44,13 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 -	sndExplode = "snd_explode_indoor",
 
 **PDA**
-
+-	sndShow = "snd_draw_indoor",
+-	sndHide = "snd_holster_indoor",
+-	sndShowEmpty = "snd_draw_empty_indoor", -- PDA
+-	sndHideEmpty = "snd_holster_empty_indoor", -- PDA
 -	sndButtonPress = "snd_btn_press_indoor", -- PDA
 -	sndButtonRelease = "snd_btn_release_indoor", -- PDA
 -	sndEmptyBattery = "snd_empty_indoor",  -- PDA
--	sndHideEmpty = "snd_holster_empty_indoor", -- PDA
 
 **Misc item**
 
