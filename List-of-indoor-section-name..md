@@ -8,6 +8,8 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 - snd_shoot_actor_first_indoor - snd_silncer_shoot_actor_first_indoor
 - snd_shot_misfire_indoor - snd_silncer_shot_misfire_indoor
 - snd_shot_misfire_actor_indoor - snd_silncer_shot_misfire_actor_indoor
+- snd_shot_first_indoor - snd_silncer_shot_first_indoor
+- snd_empty_first_indoor
 - snd_tail_indoor - snd_silncer_tail_indoor: For extra tail sounds when in large indoor area.
 
 # Others:
