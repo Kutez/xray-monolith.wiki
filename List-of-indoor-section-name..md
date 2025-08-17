@@ -3,14 +3,14 @@
 Shot sounds is mainly coded from the engine side, have full support like transitioning from in to outdoor and vice versa (expect NPC). Sounds from Other sounds section don't, either full indoor or full outdoor when the indoor score surpasses a certain score (0.75)
 # Shot sounds: 
 [normal gun sound] - [silencer variation]
-- snd_shoot_indoor - snd_silncer_shot_indoor
-- snd_shoot_actor_indoor - snd_silncer_shot_actor_indoor
-- snd_shoot_actor_first_indoor - snd_silncer_shoot_actor_first_indoor
-- snd_shot_misfire_indoor - snd_silncer_shot_misfire_indoor
-- snd_shot_misfire_actor_indoor - snd_silncer_shot_misfire_actor_indoor
-- snd_shot_first_indoor - snd_silncer_shot_first_indoor
-- snd_empty_first_indoor
-- snd_tail_indoor - snd_silncer_tail_indoor: For extra tail sounds when in large indoor area.
+- `snd_shoot_indoor` - `snd_silncer_shot_indoor`
+- `snd_shoot_actor_indoor` - `snd_silncer_shot_actor_indoor`
+- `snd_shoot_actor_first_indoor` - `snd_silncer_shoot_actor_first_indoor`
+- `snd_shot_misfire_indoor` - `snd_silncer_shot_misfire_indoor`
+- `snd_shot_misfire_actor_indoor` - `snd_silncer_shot_misfire_actor_indoor`
+- `snd_shot_first_indoor` - `snd_silncer_shot_first_indoor`
+- `snd_empty_first_indoor`
+- `snd_tail_indoor` - `snd_silncer_tail_indoor`: For extra tail sounds when in large indoor area.
 
 # Others:
 **Gun**
