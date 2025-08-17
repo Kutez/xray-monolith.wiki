@@ -14,6 +14,7 @@ Shot sounds is mainly coded from the engine side, have full support like transit
 
 # Others:
 **Gun**
+-	SndFromAnimationCommon = "scripted_snd_[...]_indoor"
 -	sndShow = "snd_draw_indoor",
 -	sndShowActor = "snd_draw_actor_indoor",
 -	sndHide = "snd_holster_indoor",
