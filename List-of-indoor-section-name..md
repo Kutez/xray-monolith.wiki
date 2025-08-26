@@ -8,6 +8,8 @@
 - `snd_shot_misfire_indoor` - `snd_silncer_shot_misfire_indoor`
 - `snd_shot_misfire_actor_indoor` - `snd_silncer_shot_misfire_actor_indoor`
 - `snd_shot_first_indoor` - `snd_silncer_shot_first_indoor`
+- `snd_shoot_actor_first_ads_indoor` - `snd_silncer_shot_actor_first_ads_indoor`
+- `snd_shoot_actor_ads_indoor` - `snd_silncer_shot_actor_ads_indoor`
 - `snd_empty_first_indoor`
 - `snd_tail_indoor` - `snd_silncer_tail_indoor`: For extra tail sounds when in large indoor area.
 
